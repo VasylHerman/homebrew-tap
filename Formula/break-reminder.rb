@@ -6,6 +6,13 @@ class BreakReminder < Formula
   license "MIT"
   head "https://github.com/VasylHerman/break-reminder.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/VasylHerman/homebrew-tap/releases/download/break-reminder-0.23.1"
+    sha256                               arm64_sequoia: "9a6555f80a2e29a539065663248e4a11eeda4a92078629d69a9f77c8bb94a199"
+    sha256                               arm64_sonoma:  "60993a25853a029c09cc3b10c0ef551a105a336d5874cf6ea328828cdcbadab4"
+    sha256 cellar: :any_skip_relocation, sequoia:       "59b91cd24ad512b73603f369445157a26b9b532f75e161bc96b75302244df4f6"
+  end
+
   depends_on macos: :ventura
 
   def install
