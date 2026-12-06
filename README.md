@@ -1,10 +1,11 @@
 # homebrew-tap
 
-Homebrew formulae for my macOS tools.
+Homebrew formulae and casks for my macOS tools.
 
 ```sh
 brew tap vasylherman/tap
 brew install break-reminder
+brew install --cask vhspaces
 ```
 
 Bottles (prebuilt binaries) are published by the Bottle workflow for Apple Silicon on macOS 14 and
@@ -16,3 +17,7 @@ Command Line Tools: if you see "Your Command Line Tools are too outdated", run
 | Formula | Description |
 | --- | --- |
 | `break-reminder` | Menu bar app that counts work and rest time and reminds you to take a break. Built from source. |
+
+| Cask | Description |
+| --- | --- |
+| `vhspaces` | [VHSpaces](https://vasylherman.github.io/VHSpaces/): i3-style tiling window manager for macOS 15+. Prebuilt universal app from [GitHub Releases](https://github.com/VasylHerman/VHSpaces/releases). |
