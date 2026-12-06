@@ -1,6 +1,6 @@
 cask "vhspaces" do
-  version "0.7.1"
-  sha256 "22ef60731c39161b212f201e7ae2434d58ca7d2bf21e4780c46e712c39e39c4e"
+  version "0.8.0"
+  sha256 "99741c22d9bc487d08ecd50146954c92a4f63ee26738b31abe696c12fefbeb60"
 
   url "https://github.com/VasylHerman/VHSpaces/releases/download/v#{version}/VHSpaces-#{version}.zip"
   name "VHSpaces"
