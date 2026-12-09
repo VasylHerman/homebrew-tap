@@ -1,11 +1,11 @@
 cask "udspace" do
-  version "0.0.2"
-  sha256 "f519b6be0fb06508fdd2ebc5dd398c172340729c77da62fab45f66f077d39074"
+  version "0.0.3"
+  sha256 "90f8b332741d84b0d2e9eb39fc5721715f05b816ef30eebc2ad2c19793245006"
 
-  url "https://github.com/vasylherman/udspace/releases/download/v#{version}/udspace-#{version}-macos-universal.tar.gz"
+  url "https://github.com/VasylHerman/UDSpace/releases/download/v#{version}/udspace-#{version}-macos-universal.tar.gz"
   name "UDSpace"
   desc "Keyboard-driven tiling window manager"
-  homepage "https://vasylherman.github.io/udspace/"
+  homepage "https://vasylherman.github.io/UDSpace/"
 
   binary "udspace-#{version}-macos-universal/udspace"
 
