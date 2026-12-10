@@ -1,6 +1,6 @@
 cask "udspace" do
-  version "0.0.56"
-  sha256 "9780d3da55b02aa2fbb052d16cbff57f877e0b39e67375e6f7f89dc0c9ad0dc2"
+  version "0.0.57"
+  sha256 "393e26f780787e2aca3a734b0292f0e1e04db2a19e41d9539f0f98cb20ed7bdc"
 
   url "https://github.com/VasylHerman/UDSpace/releases/download/v#{version}/udspace-#{version}-macos-universal.tar.gz"
   name "UDSpace"
